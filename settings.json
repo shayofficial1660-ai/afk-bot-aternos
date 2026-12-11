@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 25565,
+    "ip": "oneblocksmp-6Ztb.aternos.me",
+    "port": 50861,
     "version": "1.21.1"
   },
   "position": {
